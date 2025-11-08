@@ -1,0 +1,14 @@
+:root{ --bg:#f5f7fb; --card:#fff; --accent:#0b5cff; --muted:#666 }
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;background:var(--bg);margin:0;padding:0}
+header{background:var(--accent);color:#fff;padding:12px 20px}
+main{display:grid;grid-template-columns:320px 1fr;gap:16px;padding:20px}
+section{background:var(--card);padding:12px;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+label{display:block;margin:6px 0;font-size:14px}
+input{width:100%;padding:6px;border:1px solid #ddd;border-radius:4px}
+.form-actions{display:flex;gap:8px;margin-top:8px}
+button{background:var(--accent);color:#fff;border:none;padding:8px 12px;border-radius:4px;cursor:pointer}
+button.secondary{background:#666}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+pre{white-space:pre-wrap;background:#111;color:#e6e6e6;padding:8px;border-radius:4px}
+@media(max-width:900px){main{grid-template-columns:1fr;}}
